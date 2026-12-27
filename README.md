@@ -1,5 +1,7 @@
 # Piton Studio Beta — Local-First 3D CAD Workbench, CLI & Agent Skills
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-berryhill-piton-beta-dfaf0609/badge.svg)](https://www.tensorblock.co/mcp/servers/github-berryhill-piton-beta-dfaf0609)
+
 [Website](https://pitonstudio.com) · [Latest Release](https://github.com/berryhill/piton-beta/releases/latest) · [Agentic Setup Runbook](https://pitonstudio.com/get-started.md) · [Agent Skills](skills/piton/SKILL.md) · [Issues](https://github.com/berryhill/piton-beta/issues) · [Discord (Optional)](https://discord.gg/xJGBRC7xz)
 
 **Piton Studio** is a local-first parametric 3D CAD workbench powered by OpenCASCADE B-rep, Manifold, SQLite WASM, and WebGL2 — built for both direct human modeling and live AI agent collaboration via MCP (`piton-mcp`) and CLI (`piton`).
